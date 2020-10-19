@@ -1,8 +1,4 @@
 
-## 1.1 Short Description of the PathGenerator File.
-
-### The PathGenerator tool is used by the FRC team to plan the pathing for a robot during the autonomous period of an FRC Match. The paths are planned by team members prior to a match then uploaded to the robot for use during the game. This planning allows for a more fine-grained approach to autonomous robot behavior. The team members plan the path of the robot across the field, then deconstruct that path into a series of nodes, which are also called waypoints. Each waypoint of the path includes the various values the robot's control system needs to move it along the path to the next waypoint. These values include, desired velocity (speed and direction), k-constants for the PID loops, and a free-form text field that is human readable. 
-
 ### The output of the PathGenerator is the file described here. 
 
 ## 2.0 Description of the Data 
